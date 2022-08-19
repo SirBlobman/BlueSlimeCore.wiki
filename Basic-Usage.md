@@ -15,6 +15,7 @@
 ```
 
 ## Dependency
+
 ```xml
 <dependencies>
     <!-- BlueSlimeCore Plugin -->
@@ -30,6 +31,7 @@
 # Gradle Dependency
 
 ## Repository
+
 ```groovy
 repositories {
     maven {
@@ -39,8 +41,17 @@ repositories {
 ```
 
 ## Dependency
+
 ```groovy
 dependencies {
     compileOnly 'com.github.sirblobman.api:core:VERSION'
 }
+```
+
+# Bukkit Dependency
+
+## plugin.yml
+```yml
+depend:
+  - "BlueSlimeCore"
 ```
