@@ -12,6 +12,9 @@ The numbers are your resource identifier. In our example, the resource identifie
 Add the following code to your main plugin class. Your main class is the java file that `extends JavaPlugin`.
 
 ```java
+import com.github.sirblobman.api.core.CorePlugin;
+import com.github.sirblobman.api.update.UpdateManager;
+
 @Override
 public void onEnable() {
     // Your other plugin code....
