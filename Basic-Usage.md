@@ -32,6 +32,8 @@
 
 ## Repository
 
+Groovy:
+
 ```groovy
 repositories {
     maven {
@@ -40,11 +42,31 @@ repositories {
 }
 ```
 
+Kotlin:
+
+```kotlin
+repositories {
+    maven {
+      url = uri("https://nexus.sirblobman.xyz/repository/public/")
+    }
+}
+```
+
 ## Dependency
+
+Groovy:
 
 ```groovy
 dependencies {
     compileOnly 'com.github.sirblobman.api:core:VERSION'
+}
+```
+
+Kotlin:
+
+```kotlin
+dependencies {
+    compileOnly("com.github.sirblobman.api:core:VERSION")
 }
 ```
 
