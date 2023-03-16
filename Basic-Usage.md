@@ -1,4 +1,4 @@
-![Maven metadata URL](https://img.shields.io/maven-metadata/v?label=version&metadataUrl=https%3A%2F%2Fnexus.sirblobman.xyz%2Frepository%2Fpublic%2Fcom%2Fgithub%2Fsirblobman%2Fapi%2Fcore%2Fmaven-metadata.xml&style=plastic)
+![Maven metadata URL](https://img.shields.io/maven-metadata/v?label=version&metadataUrl=https%3A%2F%2Fnexus.sirblobman.xyz%2Fpublic%2Fcom%2Fgithub%2Fsirblobman%2Fapi%2Fcore%2Fmaven-metadata.xml&style=plastic)
 
 # Maven Dependency
 
@@ -9,7 +9,7 @@
     <!-- SirBlobman Public Repository -->
     <repository>
         <id>sirblobman-public</id>
-        <url>https://nexus.sirblobman.xyz/repository/public/</url>
+        <url>https://nexus.sirblobman.xyz/public/</url>
     </repository>
 </repositories>
 ```
@@ -37,7 +37,7 @@ Groovy:
 ```groovy
 repositories {
     maven {
-        url "https://nexus.sirblobman.xyz/repository/public/"
+        url "https://nexus.sirblobman.xyz/public/"
     }
 }
 ```
@@ -47,7 +47,7 @@ Kotlin:
 ```kotlin
 repositories {
     maven {
-      url = uri("https://nexus.sirblobman.xyz/repository/public/")
+      url = uri("https://nexus.sirblobman.xyz/public/")
     }
 }
 ```
