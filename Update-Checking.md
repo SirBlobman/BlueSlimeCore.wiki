@@ -14,7 +14,7 @@ Add the following code to your main plugin class. Your main class is the java fi
 
 ```java
 import com.github.sirblobman.api.core.CorePlugin;
-import com.github.sirblobman.api.update.UpdateManager;
+import com.github.sirblobman.api.update.SpigotUpdateManager;
 
 @Override
 public void onEnable() {
@@ -58,7 +58,8 @@ Add the following code to your main plugin class. Your main class is the java fi
 
 ```java
 import com.github.sirblobman.api.core.CorePlugin;
-import com.github.sirblobman.api.update.UpdateManager;
+import com.github.sirblobman.api.update.HangarInfo;
+import com.github.sirblobman.api.update.HangarUpdateManager;
 
 @Override
 public void onEnable() {
