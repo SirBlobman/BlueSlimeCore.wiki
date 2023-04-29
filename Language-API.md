@@ -133,3 +133,7 @@ public void sendExamples(CommandSender sender) {
     languageManager.sendTitle(sender, "title-one")
 }
 ```
+
+## Extra Information
+
+You can find out more information about the language API in BlueSlimeCore by reviewing the [source files](https://github.com/SirBlobman/BlueSlimeCore/tree/main/language/src/main/java/com/github/sirblobman/api/language)
