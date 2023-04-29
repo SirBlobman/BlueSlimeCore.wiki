@@ -4,7 +4,7 @@ This wiki will guide you on how to use BlueSlimeCore as a library in your plugin
 
 ### Recommended Order
 
-You can read them in whatever order you choose, but this is the recommended order for the best experience:
+You can read the wiki pages in whatever order you choose, but this is the recommended order for the best experience:
 
 - [[Dependency Information|Dependency-Information]]
 - [[Configuration API|Configuration-API]]
