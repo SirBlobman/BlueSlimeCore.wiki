@@ -6,8 +6,8 @@ This wiki will guide you on how to use BlueSlimeCore as a library in your plugin
 
 You can read them in whatever order you choose, but this is the recommended order for the best experience:
 
-- [Dependency Information](../Dependency-Information)
-- [Configuration API](../Configuration-API)
-  - [Language API](../Language-API)
-- [Command API](../Command-API)
-- [Update Checking](../Update-Checking)
+- [[Dependency Information|Dependency-Information]]
+- [[Configuration API|Configuration-API]]
+  - [[Language API|Language-API]]
+- [[Command API|Command-API]]
+- [[Update Checking|Update-Checking]]
