@@ -26,7 +26,7 @@ public void onEnable() {
 private void registerUpdateChecker() {
     long resourceId = 31689; // Replace this number with your plugin's identifier.
     CorePlugin corePlugin = JavaPlugin.getPlugin(CorePlugin.class);
-    SpigotUpdateManager<?> updateManager = corePlugin.getSpigotUpdateManager();
+    SpigotUpdateManager updateManager = corePlugin.getSpigotUpdateManager();
     updateManager.addResource(this, resourceId);
 }
 ```
@@ -74,7 +74,7 @@ private void registerUpdateChecker() {
     HangarInfo hangarInfo = new HangarInfo(author, projectName);
 
     CorePlugin corePlugin = JavaPlugin.getPlugin(CorePlugin.class);
-    HangarUpdateManager<?> hangarUpdateManager = corePlugin.getHangarUpdateManager();
+    HangarUpdateManager hangarUpdateManager = corePlugin.getHangarUpdateManager();
     hangarUpdateManager.addProject(this, hangarInfo);
 }
 ```
