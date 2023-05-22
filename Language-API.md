@@ -44,6 +44,24 @@ public final class YourPlugin extends JavaPlugin {
 }
 ```
 
+This code is always required:
+
+```java
+@Override
+public void onLoad() {
+    // Other Code
+    LanguageManager languageManager = getLanguageManager();
+    languageManager.saveDefaultLanguages();
+}
+
+@Override
+public void onEnable() {
+    LanguageManager languageManager = getLanguageManager();
+    languageManager.reloadLanguages();
+    languageManager.onPluginEnable();
+}
+```
+
 ## Using LanguageManager
 
 ### Configuration File
