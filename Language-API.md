@@ -49,13 +49,15 @@ This code is always required:
 ```java
 @Override
 public void onLoad() {
-    // Other Code
+    // Other Code here...
     LanguageManager languageManager = getLanguageManager();
     languageManager.saveDefaultLanguages();
 }
 
 @Override
 public void onEnable() {
+    // Other Code here...
+
     LanguageManager languageManager = getLanguageManager();
     languageManager.reloadLanguages();
     languageManager.onPluginEnable();
