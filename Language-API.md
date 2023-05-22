@@ -85,7 +85,7 @@ use-placeholder-api: false
 
 `console-locale`: This allows you to change the language used for messages sent to the server console. 
 
-`use-placeholder-api`: See [PlaceholderAPI Support](#placeholderapi-support]
+`use-placeholder-api`: See [PlaceholderAPI Support](#placeholderapi-support)
 
 **Example Locale File:** `en_us.lang.yml`
 ```yml
